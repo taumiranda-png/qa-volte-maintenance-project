@@ -1,8 +1,8 @@
-QA Project - VoLTE Service Deployment
+📱 QA Project - VoLTE Service Deployment
 📋 Overview
 This project demonstrates QA activities performed during the deployment and validation of a VoLTE service in a telecommunications environment.
 
-The project involved functional testing, homologation, validation of business rules, database verification and release support activities.
+The project involved functional testing, homologation, business rule validation, database verification and release support activities.
 
 🎯 Objectives
 Validate VoLTE service availability
@@ -16,7 +16,6 @@ Functional Testing
 Regression Testing
 Test Case Design
 Requirements Analysis
-Defect Validation
 SQL Validation
 Release Verification
 Telecom Systems
@@ -32,14 +31,14 @@ Objective: Validate VoLTE service activation for control customers.
 Expected Result: Service successfully activated.
 
 CT-03 - Administrative Portal Validation
-Objective: Validate VoLTE activation through the administration interface.
+Objective: Validate VoLTE activation through an administration interface.
 
 Expected Result: Service successfully associated with the customer.
 
 🔄 Rollback Validation
 The project included rollback verification procedures to ensure safe deployment and recovery in case of failure.
 
-⚠ Risks Evaluated
+⚠️ Risks Evaluated
 Partial data update failure
 Incorrect service association
 Data consistency issues
@@ -50,19 +49,17 @@ As QA Analyst, my responsibilities included:
 Requirements analysis
 Test planning
 Test case creation
-Functional execution
-Regression validation
+Functional testing
+Regression testing
 Defect reporting
 Release support
 Homologation support
-📚 Project Type
-Telecommunications Software Testing Project
-
-🚀 Tools and Concepts
+🚀 Tools & Technologies
 SQL
 QA Methodologies
 Functional Testing
 Regression Testing
-Release Validation
+Telecommunications Systems
 Test Documentation
-Telecom Business Rules
+📚 Project Type
+Telecommunications Software Testing Project
